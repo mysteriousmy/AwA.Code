@@ -1,0 +1,6 @@
+origin | default | app_id = GTK Application | Motion.cs — WaylandDemo — AwA.Code
+pick | default | app_id = GTK Application | Motion.cs — WaylandDemo — AwA.Code
+origin | wayland | app_id = GTK Application | Motion.cs — WaylandDemo — AwA.Code
+pick | wayland | app_id = com.awa.code | Motion.cs — WaylandDemo — AwA.Code
+origin | x11 | app_id = GTK Application | Motion.cs — WaylandDemo — AwA.Code
+pick | x11 | WM_CLASS(STRING) = "AwA Code", "AwA Code" | Motion.cs — WaylandDemo — AwA.Code
